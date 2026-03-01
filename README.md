@@ -96,8 +96,8 @@ cpp09/
 
 ## Compilation
 
-All exercises compile with:
+All Makefiles compile with the following flags:
 
-```
-c++ -Wall -Wextra -Werror -std=c++98
+```bash
+c++ -Wall -Wextra -Werror -std=c++98 -o <executable> <source_files>
 ```
